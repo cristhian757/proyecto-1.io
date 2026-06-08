@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pagina de cristhian</title>
+    <script src="../js/eje1.js"></script>
+    <link rel="stylesheet" href="../css/estilo1.css">
+</head>
+<body>
+    <div class="padre"></div>
+    <header>
+        pagina de cristhian miguel nina condori 
+    </header>
+    <div class="hijo"></div>
+    <nav>
+        <h3>menu</h3>
+        <ul>
+            <li><a href="../pags/pag1.html">inicio</a></li>
+            <li><a href="../pags/pag.html">estilo y elementos</a></li>
+            <li><a href="../pags/js.html">formulario</a></li>
+            <li><a href="../pags/js2.html">convertor de bases</a></li>
+            <li><a href="../pags/el clima.html">el clima</a></li>
+        </ul>
+    </nav>
+    <main>
+        
+        <div id="pag4" class="seccion">
+                    <h2>Conversor de Bases Numéricas</h2>
+                    <div class="conversor">
+                        <div class="grupo-campo">
+                            <label for="baseOrigen">Base de Origen (2-36):</label>
+                            <input type="number" id="baseOrigen" min="2" max="36" placeholder="Ej: 10, 2, 16">
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="numero">Número a Convertir:</label>
+                            <input type="text" id="numero" placeholder="Ej: 123, 1010, FF">
+                        </div>
+                        <div class="grupo-campo">
+                            <label for="baseDestino">Base de Destino (2-36):</label>
+                            <input type="number" id="baseDestino" min="2" max="36" placeholder="Ej: 2, 8, 16">
+                        </div>
+
+                        <button type="button" onclick="convertirBase()">CALCULAR</button>
+
+                        <div id="resultadoConversion" class="mensaje"></div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </main>
+    
+    <footer>
+            desarrollado por: cristhian miguel nina condori , 2026
+        </footer>
+    </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+ * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #fff9c4;
+            color: #333;
+        }
+
+        .padre {
+            border: 3px solid red;
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 10px;
+            background-color: white;
+        }
+
+        header {
+            border: 2px solid red;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-size: 22px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .hijo1 {
+            display: flex;
+            gap: 10px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            border: 2px solid red;
+            background-color: #81c784;
+            width: 25%;
+            padding: 15px;
+        }
+
+        nav ul {
+            list-style: none;
+        }
+
+        nav ul li {
+            margin: 10px 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: #222;
+            font-weight: bold;
+            display: block;
+            padding: 8px;
+            background-color: #a5d6a7;
+            border-radius: 4px;
+        }
+
+        nav ul li a:hover {
+            background-color: #66bb6a;
+            color: white;
+        }
+
+        main {
+            border: 2px solid red;
+            background-color: #fff3e0;
+            width: 75%;
+            padding: 20px;
+        }
+
+        footer {
+            border: 2px solid red;
+            background-color: #ff6b6b;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            font-size: 14px;
+        }
+        .seccion {
+            display: none;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+        table {
+            border-collapse: collapse;
+            width: 100%;
+            margin: 15px 0;
+        }
+
+        table, th, td {
+            border: 1px solid #2e7d32;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #81c784;
+            color: white;
+        }
+
+        .lista-estilo {
+            margin: 15px 0 15px 30px;
+        }
+
+        .iamgen de futbol{
+            width: 200px;
+            height: auto;
+            display: block;
+            margin: 15px auto;
+            border: 3px solid #2196f3;
+            border-radius: 8px;
+        }
+        .formulario {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .campo {
+            margin: 12px 0;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            border: 1px solid #9575cd;
+            border-radius: 4px;
+        }
+
+        button {
+            background-color: #673ab7;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background-color: #512da8;
+        }
+
+        .mensaje {
+            margin-top: 10px;
+            padding: 10px;
+            border-radius: 4px;
+            display: none;
+        }
+
+        .exito {
+            background-color: #c8e6c9;
+            color: #2e7d32;
+            border: 1px solid #66bb6a;
+        }
+
+        .error {
+            background-color: #ffcdd2;
+            color: #c62828;
+            border: 1px solid #ef5350;
+        }
+        .conversor {
+            max-width: 400px;
+            margin: 0 auto;
+        }
+
+        .grupo-campo {
+            margin: 15px 0;
+        }

@@ -1,0 +1,86 @@
+body {
+            display: flex; /* Para poner el menú y el contenido uno al lado del otro */
+            min-height: 100vh;
+            background-color: #f0f4f8;
+        }
+
+        /* ===== 🟢 MENÚ LATERAL IZQUIERDO (ARREGLADO) ===== */
+        .menu-lateral {
+            width: 220px; /* Ancho fijo y adecuado */
+            background-color: #81c784; /* Verde bonito como en tu diseño */
+            padding: 20px 10px;
+            box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+        }
+
+        .menu-lateral h3 {
+            text-align: center;
+            color: #1b5e20;
+            margin-bottom: 25px;
+            font-size: 20px;
+            border-bottom: 2px solid #4caf50;
+            padding-bottom: 10px;
+        }
+
+        .menu-lateral ul {
+            list-style: none; /* Quitar puntos de lista */
+        }
+
+        .menu-lateral ul li {
+            margin: 12px 0; /* Espacio entre cada opción */
+        }
+
+        .menu-lateral ul li a {
+            display: block;
+            padding: 12px 15px;
+            text-decoration: none;
+            color: #212121;
+            font-weight: bold;
+            background-color: #a5d6a7; /* Fondo de cada opción */
+            border-radius: 6px;
+            transition: all 0.3s ease; /* Animación suave */
+            text-align: center;
+        }
+
+        /* Efecto cuando pasas el ratón por encima */
+        .menu-lateral ul li a:hover {
+            background-color: #66bb6a; /* Verde más oscuro */
+            color: white;
+            transform: translateX(5px); /* Se mueve un poquito a la derecha */
+        }
+
+        /* ===== 📄 CONTENIDO PRINCIPAL ===== */
+        .contenido-principal {
+            flex: 1; /* Ocupa todo el espacio restante */
+            padding: 30px;
+            background-color: #ffffff;
+        }
+
+        /* Estilos de tabla, lista e imagen (como en tu ejemplo) */
+        table {
+            border-collapse: collapse;
+            width: 80%;
+            margin: 20px auto;
+        }
+        table, th, td {
+            border: 1px solid #2e7d32;
+        }
+        th {
+            background-color: #81c784;
+            padding: 12px;
+            color: white;
+        }
+        td {
+            padding: 10px;
+            text-align: center;
+        }
+
+        .lista-ejemplo, .imagen-ejemplo {
+            margin: 20px auto;
+            width: 80%;
+        }
+        .imagen-ejemplo img {
+            display: block;
+            margin: 0 auto;
+            border: 3px solid #2196f3;
+            border-radius: 8px;
+        }
